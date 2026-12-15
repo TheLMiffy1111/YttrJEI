@@ -60,6 +60,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 		}
 	}
@@ -184,7 +185,8 @@ dependencies {
 	modImplementation "com.terraformersmc:modmenu:7.2.2"
 
 	// JEI
-	modImplementation("mezz.jei:jei-1.20.1-fabric:15.49.0.193") {transitive = false}
+	modImplementation("net.mezzdev.config:mezz_config-1.20.1-fabric:0.7.1") {transitive = false}
+	modImplementation("mezz.jei:jei-1.20.1-fabric:15.75.0.244") {transitive = false}
 	include(modImplementation("thelm.jeidrawables:JEIDrawables-Fabric:20.1.7"))
 
 	// Yttr Dependencies
